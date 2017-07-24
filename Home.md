@@ -2,4 +2,4 @@ bellows is a Python 3 project to implement ZigBee support for EmberZNet devices 
 
 * [API](api)
 * [CLI](cli)
-* [Home Assistant](hass)
+* [Home Assistant](Home-Assistant)

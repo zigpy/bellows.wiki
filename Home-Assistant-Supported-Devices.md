@@ -2,7 +2,7 @@ The current goal is to support the [Zigbee Home Automation Profile](http://www.z
 
 Supported device classes:
 
-* [binary_sensor](Home-Assistant/Supported-Devices/binary_sensor)
-* [light](Home-Assistant/Supported-Devices/light)
-* [sensor](Home-Assistant/Supported-Devices/sensor)
-* [switch](Home-Assistant/Supported-Devices/switch)
+* [binary_sensor](home-assistant-binary_sensor)
+* [light](home-assistant-light)
+* [sensor](home-assistant-sensor)
+* [switch](home-assistant-switch)
